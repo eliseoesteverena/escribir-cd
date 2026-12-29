@@ -715,125 +715,125 @@ async function generatePDF(correo, output = 'pdf') {
         cuerpo_cd: editor.innerHTML
     };
 
-    const config = {
+        const config = {
         nombre_rt: {
             sizesAndPos: {
-                cd_correo_arg: { x: 2.54, y: 3, width: 8.12, height: 1.26 },
+                cd_correo_arg: { x: 2.54, y: 2.85, width: 8.12, height: 1.26 },
                 cd_correo_andreani: { x: 1.37, y: 2.86, width: 9.3, height: 0.5 }
             }, text: datos.nombre_rt
         },
         domicilio_rt: {
             sizesAndPos: {
-                cd_correo_arg: { x: 2.54, y: 4.75, width: 8.12, height: 0.49 },
+                cd_correo_arg: { x: 2.54, y: 4.60, width: 8.12, height: 0.49 },
                 cd_correo_andreani: { x: 1.37, y: 3.73, width: 9.3, height: 0.5 }
             }, text: datos.domicilio_rt
         },
         cp_rt: {
             sizesAndPos: {
-                cd_correo_arg: { x: 2.55, y: 5.56, width: 2.3, height: 0.47 },
+                cd_correo_arg: { x: 2.55, y: 5.41, width: 2.3, height: 0.47 },
                 cd_correo_andreani: { x: 1.37, y: 4.6, width: 1.5, height: 0.5 }
             }, text: datos.cp_rt
         },
         localidad_rt: {
             sizesAndPos: {
-                cd_correo_arg: { x: 5, y: 5.56, width: 2.92, height: 0.47 },
+                cd_correo_arg: { x: 5, y: 5.41, width: 2.92, height: 0.47 },
                 cd_correo_andreani: { x: 2.98, y: 4.6, width: 2.96, height: 0.5 }
             }, text: datos.localidad_rt
         },
         provincia_rt: {
             sizesAndPos: {
-                cd_correo_arg: { x: 8, y: 5.56, width: 2.57, height: 0.47 },
+                cd_correo_arg: { x: 8, y: 5.41, width: 2.57, height: 0.47 },
                 cd_correo_andreani: { x: 6, y: 4.6, width: 4.67, height: 0.5 }
             }, text: datos.provincia_rt
         },
         nombre_dt: {
             sizesAndPos: {
-                cd_correo_arg: { x: 10.9, y: 3, width: 8.12, height: 1.263 },
+                cd_correo_arg: { x: 10.9, y: 2.85, width: 8.12, height: 1.263 },
                 cd_correo_andreani: { x: 11.58, y: 2.86, width: 9.3, height: 0.5 }
             }, text: datos.nombre_dt
         },
         domicilio_dt: {
             sizesAndPos: {
-                cd_correo_arg: { x: 10.9, y: 4.75, width: 8.19, height: 0.486 },
+                cd_correo_arg: { x: 10.9, y: 4.60, width: 8.19, height: 0.486 },
                 cd_correo_andreani: { x: 11.58, y: 3.73, width: 9.3, height: 0.5 }
             }, text: datos.domicilio_dt
         },
         cp_dt: {
             sizesAndPos: {
-                cd_correo_arg: { x: 10.9, y: 5.56, width: 2.3, height: 0.5 },
+                cd_correo_arg: { x: 10.9, y: 5.41, width: 2.3, height: 0.5 },
                 cd_correo_andreani: { x: 11.58, y: 4.6, width: 1.5, height: 0.5 }
             }, text: datos.cp_dt
         },
         localidad_dt: {
             sizesAndPos: {
-                cd_correo_arg: { x: 13.4, y: 5.56, width: 2.92, height: 0.5 },
+                cd_correo_arg: { x: 13.4, y: 5.41, width: 2.92, height: 0.5 },
                 cd_correo_andreani: { x: 13.19, y: 4.6, width: 2.96, height: 0.5 }
             }, text: datos.localidad_dt
         },
         provincia_dt: {
             sizesAndPos: {
-                cd_correo_arg: { x: 16.4, y: 5.56, width: 2.57, height: 0.5 },
+                cd_correo_arg: { x: 16.4, y: 5.41, width: 2.57, height: 0.5 },
                 cd_correo_andreani: { x: 16.21, y: 4.6, width: 4.67, height: 0.5 }
             }, text: datos.provincia_dt
         },
         nombre_rt_bis: {
             sizesAndPos: {
-                cd_correo_arg: { x: 2.54, y: 12.4, width: 8.13, height: 1.26 },
+                cd_correo_arg: { x: 2.54, y: 12.25, width: 8.13, height: 1.26 },
                 cd_correo_andreani: { x: 1.37, y: 10.19, width: 9.3, height: 0.5 }
             }, text: datos.nombre_rt_bis
         },
         domicilio_rt_bis: {
             sizesAndPos: {
-                cd_correo_arg: { x: 2.54, y: 14.15, width: 8.12, height: 0.49 },
+                cd_correo_arg: { x: 2.54, y: 14.00, width: 8.12, height: 0.49 },
                 cd_correo_andreani: { x: 1.37, y: 11.06, width: 9.3, height: 0.5 }
             }, text: datos.domicilio_rt_bis
         },
         cp_rt_bis: {
             sizesAndPos: {
-                cd_correo_arg: { x: 2.55, y: 14.96, width: 2.3, height: 0.5 },
+                cd_correo_arg: { x: 2.55, y: 14.81, width: 2.3, height: 0.5 },
                 cd_correo_andreani: { x: 1.37, y: 11.93, width: 1.5, height: 0.5 }
             }, text: datos.cp_rt_bis
         },
         localidad_rt_bis: {
             sizesAndPos: {
-                cd_correo_arg: { x: 5, y: 14.96, width: 2.92, height: 0.5 },
+                cd_correo_arg: { x: 5, y: 14.81, width: 2.92, height: 0.5 },
                 cd_correo_andreani: { x: 2.98, y: 11.93, width: 2.96, height: 0.5 }
             }, text: datos.localidad_rt_bis
         },
         provincia_rt_bis: {
             sizesAndPos: {
-                cd_correo_arg: { x: 8, y: 14.96, width: 2.57, height: 0.5 },
+                cd_correo_arg: { x: 8, y: 14.81, width: 2.57, height: 0.5 },
                 cd_correo_andreani: { x: 6, y: 11.93, width: 4.67, height: 0.5 }
             }, text: datos.provincia_rt_bis
         },
         nombre_dt_bis: {
             sizesAndPos: {
-                cd_correo_arg: { x: 10.9, y: 12.4, width: 8.12, height: 1.263 },
+                cd_correo_arg: { x: 10.9, y: 12.25, width: 8.12, height: 1.263 },
                 cd_correo_andreani: { x: 11.58, y: 10.19, width: 9.3, height: 0.5 }
             }, text: datos.nombre_dt_bis
         },
         domicilio_dt_bis: {
             sizesAndPos: {
-                cd_correo_arg: { x: 10.9, y: 14.15, width: 8.19, height: 0.486 },
+                cd_correo_arg: { x: 10.9, y: 14.00, width: 8.19, height: 0.486 },
                 cd_correo_andreani: { x: 11.58, y: 11.06, width: 9.3, height: 0.5 }
             }, text: datos.domicilio_dt_bis
         },
         cp_dt_bis: {
             sizesAndPos: {
-                cd_correo_arg: { x: 10.9, y: 14.96, width: 2.3, height: 0.5
+                cd_correo_arg: { x: 10.9, y: 14.81, width: 2.3, height: 0.5
                 },
                 cd_correo_andreani: { x: 11.58, y: 11.93, width: 1.5, height: 0.5 }
             }, text: datos.cp_dt_bis
         },
         localidad_dt_bis: {
             sizesAndPos: {
-                cd_correo_arg: { x: 13.4, y: 14.96, width: 2.92, height: 0.5 },
+                cd_correo_arg: { x: 13.4, y: 14.81, width: 2.92, height: 0.5 },
                 cd_correo_andreani: { x: 13.19, y: 11.93, width: 2.96, height: 0.5 }
             }, text: datos.localidad_dt_bis
         },
         provincia_dt_bis: {
             sizesAndPos: {
-                cd_correo_arg: { x: 16.4, y: 14.96, width: 2.57, height: 0.5 },
+                cd_correo_arg: { x: 16.4, y: 14.81, width: 2.57, height: 0.5 },
                 cd_correo_andreani: { x: 16.21, y: 11.93, width: 4.67, height: 0.5 }
             }, text: datos.provincia_dt_bis
         },
@@ -844,6 +844,7 @@ async function generatePDF(correo, output = 'pdf') {
             }, text: datos.cuerpo_cd
         }
     };
+
 
     const cuerpoPos = config.cuerpo_cd.sizesAndPos[correo];
     const cuerpoPages = await paginateBody(datos.cuerpo_cd, cuerpoPos.width, cuerpoPos.height);
