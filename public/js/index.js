@@ -180,24 +180,31 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Botón "Pegá directamente"
-    if (btnPaste) {
-        btnPaste.addEventListener('click', async () => {
-            try {
-                // Leer el portapapeles del usuario
-                const text = await navigator.clipboard.readText();
-                if (text && text.trim().length > 0) {
-                    const inputContent = { text: text };
-                    // Enviar directamente a la API de Gemini
-                    await callGeminiExtractionAPI(inputContent);
-                } else {
-                    alert("El portapapeles está vacío.");
-                }
-            } catch (err) {
-                console.error('Error al leer el portapapeles: ', err);
-                alert("No se pudo acceder al portapapeles. Asegúrate de dar los permisos necesarios en tu navegador.");
+    function limpiarTexto(texto) {
+    return texto
+        // Unifica los distintos tipos de salto de línea
+        .replace(/\r\n?|[\v\f\u2028\u2029]/g, '\n')
+        // Elimina caracteres invisibles
+        .replace(/[\u00AD\u200B\u2060\uFEFF]/g, '')
+        // Quita líneas vacías al inicio y final del contenido
+        .trim();
+}
+
+if (btnPaste) {
+    btnPaste.addEventListener('click', async () => {
+        try {
+            const text = limpiarTexto(await navigator.clipboard.readText());
+            if (text) {
+                await callGeminiExtractionAPI({ text });
+            } else {
+                alert("El portapapeles está vacío.");
             }
-        });
-    }
+        } catch (err) {
+            console.error('Error al pegar o procesar el texto: ', err);
+            alert("No se pudo procesar el texto. Revisa los permisos del portapapeles y la consola.");
+        }
+    });
+}
 });
 
 
